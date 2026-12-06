@@ -1,0 +1,9 @@
+<suite name="SauceDemo Automation Suite">
+    <test name="End to End E-Commerce Tests">
+        <classes>
+            <class name="com.parabank.tests.RegistrationTest"/>
+            <class name="com.parabank.tests.LoginTest"/>
+            <class name="com.parabank.tests.BankingOperationsTest"/>
+        </classes>
+    </test>
+</suite>
